@@ -1,0 +1,28 @@
+{
+  "variant": 68,
+  "student": "Савина Наталия",
+  "algorithm": "Pastry",
+  "baseline": "ping-pong",
+  "num_nodes": 1250,
+  "failure_rate": 0.07,
+  "num_lookups": 16700,
+  "simulation_duration_sec": 600,
+  "pastry_params": {
+    "id_bits": 128,
+    "b": 4,
+    "leaf_set_size": 16,
+    "neighborhood_set_size": 16,
+    "heartbeat_interval_sec": 15
+  },
+  "ping_pong_params": {
+    "avg_degree": 6,
+    "ttl": 10,
+    "heartbeat_interval_sec": 15
+  },
+  "network_params": {
+    "base_latency_ms": 20.0,
+    "jitter_ms": 5.0,
+    "lookup_timeout_ms": 2000.0
+  },
+  "random_seed": 42
+}
